@@ -1,0 +1,13 @@
+.loader-content {
+  --background: #000;
+}
+
+.loader-content::part(scroll) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader-content ion-spinner {
+  color: #fff;
+}

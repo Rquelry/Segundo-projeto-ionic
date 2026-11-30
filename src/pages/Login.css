@@ -1,0 +1,41 @@
+.login-content {
+  --background: linear-gradient(135deg, #ffffff 0%, #fff1f6 100%);
+}
+
+.tela-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  --background: #ffffff;
+  --color: #3d3035;
+  box-shadow: 0 8px 24px rgba(170, 90, 120, 0.14);
+}
+
+.login-title {
+  color: #c94f7c;
+}
+
+.login-item {
+  --background: #ffffff;
+  --color: #3d3035;
+  --border-color: #f3dbe4;
+}
+
+.login-button {
+  --background: #e85d91;
+  --background-hover: #d94d82;
+  --background-activated: #d94d82;
+  --color: #ffffff;
+}
+
+.login-link {
+  --color: #d94d82;
+}
