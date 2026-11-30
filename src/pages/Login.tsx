@@ -38,7 +38,7 @@ const Login: React.FC = () => {
                 <IonButton className="login-button" expand="block">
                   Login
                 </IonButton>
-                <IonButton className="login-link" expand="block" fill="clear">
+                <IonButton className="login-link" expand="block" fill="clear" routerLink="/register">
                   Cadastre-se
                 </IonButton>
               </IonItem>
